@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Сердечный кликер ❤️</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <h1>❤️ СЕРДЕЧНЫЙ КЛИКЕР ❤️</h1>
+    
+    <div class="counter">
+        <span id="heartCount">0</span>
+        <span class="heart-emoji">❤️</span>
+    </div>
+
+    <div class="heart-container">
+        <button id="clickButton" class="big-heart">
+            ❤️
+        </button>
+        <p class="click-hint">+1 сердечко</p>
+    </div>
+
+    <div class="upgrades">
+        <button id="autoClicker" class="upgrade-btn">
+            🤚 Автокликер <span class="price">50❤️</span>
+        </button>
+        <button id="doubleClick" class="upgrade-btn">
+            💪 Сила клика <span class="price">100❤️</span>
+        </button>
+    </div>
+
+    <div id="message" class="message hidden"></div>
+
+    <script src="script.js"></script>
+
+    <div style="text-align: center; margin-top: 30px;">
+    <button onclick="resetGame()" class="reset-btn">🔄 Новая игра</button>
+</div>
+
+</body>
+</html>
